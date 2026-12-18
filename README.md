@@ -28,7 +28,8 @@ scripts/
 ├── powershell/   # PowerShellスクリプト関連
 ├── claudecode/   # Claude Code関連
 ├── video/        # 動画変換関連（ffmpeg再エンコード）
-└── winget/       # winget（パッケージ管理）関連
+├── winget/       # winget（パッケージ管理）関連
+└── image/        # 画像・画面キャプチャ関連
 ```
 
 ## スクリプトカテゴリ
@@ -41,6 +42,7 @@ scripts/
 | [claudecode](./scripts/claudecode/) | Claude Code関連 | `Install-Skill.ps1` |
 | [video](./scripts/video/) | 動画変換関連（ffmpeg再エンコード） | `VideoReencoder.ps1` |
 | [winget](./scripts/winget/) | winget（パッケージ管理）関連 | `winget-upgrade-parallel.ps1` |
+| [image](./scripts/image/) | 画像・画面キャプチャ関連 | `capture-screen-pages.ps1` |
 
 ## 使用方法
 
